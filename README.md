@@ -5,7 +5,7 @@ Material de apoio ao artigo de Moises Miguel.
 
 > Os tempos e capturas apresentados são os registados no artigo. Valide os scripts no seu laboratório antes de usar.
 
-![Topologia](docs/img/01-topologia.png)
+![Topologia](lab-ospf-rx/docs/img/01-topologia.png)
 
 > **Nota sobre a topologia:** o servidor do laboratório é um **Windows Server**, e os scripts foram
 > executados a partir de uma máquina **Windows** (PowerShell). Algumas versões da publicação podem
