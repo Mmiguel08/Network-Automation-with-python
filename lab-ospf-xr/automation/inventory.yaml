@@ -1,0 +1,15 @@
+# IPs de gerência: o artigo mostra apenas o do Router-1 (.11).
+# .12 e .13 foram assumidos; ajuste se necessário.
+devices:
+  Router-1: {host: 192.168.100.11, platform: cisco_iosxr}
+  Router-2: {host: 192.168.100.12, platform: cisco_iosxr}
+  Router-3: {host: 192.168.100.13, platform: cisco_iosxr}
+
+# Enlaces ponto a ponto verificados pelo diagnóstico OSPF
+links:
+  - a: {device: Router-1, interface: GigabitEthernet0/0/0/1, ip: 10.10.0.5}
+    b: {device: Router-2, interface: GigabitEthernet0/0/0/0, ip: 10.10.0.6}
+  - a: {device: Router-3, interface: GigabitEthernet0/0/0/1, ip: 10.10.0.9}
+    b: {device: Router-2, interface: GigabitEthernet0/0/0/1, ip: 10.10.0.10}
+  - a: {device: Router-1, interface: GigabitEthernet0/0/0/0, ip: 10.10.0.13}
+    b: {device: Router-3, interface: GigabitEthernet0/0/0/0, ip: 10.10.0.14}
