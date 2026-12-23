@@ -7,6 +7,10 @@ Material de apoio ao artigo de Moises Miguel.
 
 ![Topologia](docs/img/01-topologia.png)
 
+> **Nota sobre a topologia:** o servidor do laboratório é um **Windows Server**, e os scripts foram
+> executados a partir de uma máquina **Windows** (PowerShell). Algumas versões da publicação podem
+> apresentar um ícone de Linux nesse servidor.
+
 ## Endereçamento
 
 | Equipamento | Loopback0 | Gi0/0/0/0 | Gi0/0/0/1 | Gi0/0/0/2 |
@@ -15,7 +19,7 @@ Material de apoio ao artigo de Moises Miguel.
 | Router-2 | 10.10.0.2/32 | 10.10.0.6/30 (R1) | 10.10.0.10/30 (R3) | 192.168.1.102/24 |
 | Router-3 | 10.10.0.3/32 | 10.10.0.14/30 (R1) | 10.10.0.9/30 (R2) | 192.168.1.103/24 |
 
-Servidor Linux: 192.168.1.14/24. Gerência (MgmtEth0/0/CPU0/0): 192.168.100.11 a .13.
+Windows Server: 192.168.1.14/24. Gerência (MgmtEth0/0/CPU0/0): 192.168.100.11 a .13.
 
 ## Como usar
 
